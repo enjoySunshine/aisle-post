@@ -1,0 +1,7 @@
+{
+  "name": "aisle-post",
+  "version": "0.20.0",
+  "description": "aisle-post",
+  "main": "./src/module/main.js",
+  "license": "MIT"
+}
